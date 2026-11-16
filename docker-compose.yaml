@@ -121,7 +121,7 @@ services:
       - --tracing-process-name=beacon
       - --trace-sample-fraction=1.0
       - --postpone-shutdown-for-proposals
-      - --enable-state-diff
+      - --enable-state-diff=${ENABLE_STATE_DIFF:-false}
       - --disable-partial-data-columns
     environment:
       - BEACON_IMAGE=${BEACON_IMAGE}
@@ -131,6 +131,7 @@ services:
       - SUGGESTED_FEE_RECIPIENT=${SUGGESTED_FEE_RECIPIENT}
       - ENABLE_TRACING=${ENABLE_TRACING:-false}
       - ENABLE_BACKFILL=${ENABLE_BACKFILL:-false}
+      - ENABLE_STATE_DIFF=${ENABLE_STATE_DIFF:-false}
 
   peer-geo-exporter:
     container_name: peer-geo-exporter

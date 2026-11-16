@@ -70,6 +70,7 @@ All other ports (Nethermind JSON-RPC `8545` and Engine API `8551`; beacon REST `
 | `SUGGESTED_FEE_RECIPIENT` | Execution-layer address passed to the beacon node (`--suggested-fee-recipient`) that receives priority fees and MEV payments from proposed blocks. Leave empty (`SUGGESTED_FEE_RECIPIENT=`) to start without one: Prysm logs a warning and falls back to the burn address (validators can still set their own via `prepareBeaconProposer`). |
 | `ENABLE_TRACING` | Optional, defaults to `false`. Set to `true` to make the beacon node export traces to Tempo (`--enable-tracing`). Only useful together with the `tempo` profile in `COMPOSE_PROFILES`. |
 | `ENABLE_BACKFILL` | Optional, defaults to `false`. Set to `true` to make the beacon node backfill historical blocks before its checkpoint-sync origin (`--enable-backfill`). |
+| `ENABLE_STATE_DIFF` | Optional, defaults to `false`. Set to `true` to make the beacon node store historical states as state diffs (`--enable-state-diff`). |
 
 
 ## Links
