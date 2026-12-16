@@ -4,12 +4,12 @@
   "metadata": {
     "name": "adnmforf",
     "namespace": "default",
-    "uid": "fe1214f3-312e-4853-bd0f-5cbb485f7329",
-    "resourceVersion": "1793951409649001",
-    "generation": 10,
-    "creationTimestamp": "2026-10-22T22:14:55Z",
+    "uid": "26031180-0c1d-41b6-aaf6-15166f98d552",
+    "resourceVersion": "1797409301625985",
+    "generation": 5,
+    "creationTimestamp": "2026-12-15T15:37:16Z",
     "labels": {
-      "grafana.app/deprecatedInternalID": "1205466081570816"
+      "grafana.app/deprecatedInternalID": "2659938824941568"
     },
     "annotations": {
       "grafana.app/createdBy": "access-policy:service",
@@ -17,12 +17,12 @@
       "grafana.app/managedBy": "classic-file-provisioning",
       "grafana.app/managerAllowsEdits": "true",
       "grafana.app/managerId": "dashboards",
-      "grafana.app/saved-from-ui": "Grafana v13.0.12 (fd417469e2)",
-      "grafana.app/sourceChecksum": "df36eec85cbfa8bd83d290e593f89d0e",
+      "grafana.app/saved-from-ui": "Grafana v13.0.15 (6a3c6f6d97)",
+      "grafana.app/sourceChecksum": "80cafba50da53f9aeef24632df54d6e4",
       "grafana.app/sourcePath": "/var/lib/grafana/dashboards/beacon-node.json",
-      "grafana.app/sourceTimestamp": "1792529829000",
-      "grafana.app/updatedBy": "user:fg21bizvsms5cf",
-      "grafana.app/updatedTimestamp": "2026-11-06T07:50:09Z"
+      "grafana.app/sourceTimestamp": "1793951519000",
+      "grafana.app/updatedBy": "user:eg7d0o041yuiof",
+      "grafana.app/updatedTimestamp": "2026-12-16T08:21:41Z"
     }
   },
   "spec": {
@@ -226,7 +226,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -393,7 +393,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -543,7 +543,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -662,7 +662,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -781,7 +781,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -919,7 +919,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -1191,7 +1191,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -1286,7 +1286,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -1503,7 +1503,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -1592,7 +1592,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "gauge",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "barShape": "rounded",
@@ -1714,7 +1714,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -2677,7 +2677,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -3121,7 +3121,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -3211,7 +3211,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -3330,7 +3330,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -3617,7 +3617,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -4067,7 +4067,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -4216,7 +4216,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "gauge",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "barShape": "flat",
@@ -4319,7 +4319,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "gauge",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "barShape": "flat",
@@ -4436,7 +4436,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -4580,7 +4580,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -5084,13 +5084,35 @@
                       },
                       "spec": {
                         "editorMode": "code",
-                        "expr": "avg_over_time(beacon_payload_gas_used[2h])",
+                        "expr": "avg_over_time(beacon_payload_gas_used[1h])",
                         "instant": false,
-                        "legendFormat": "[2h]",
+                        "legendFormat": "[1h]",
                         "range": true
                       }
                     },
                     "refId": "B",
+                    "hidden": false
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "query": {
+                      "kind": "DataQuery",
+                      "group": "prometheus",
+                      "version": "v0",
+                      "datasource": {
+                        "name": "prometheus"
+                      },
+                      "spec": {
+                        "editorMode": "code",
+                        "expr": "beacon_payload_gas_limit / 2",
+                        "instant": false,
+                        "legendFormat": "target",
+                        "range": true
+                      }
+                    },
+                    "refId": "C",
                     "hidden": false
                   }
                 },
@@ -5112,7 +5134,7 @@
                         "range": true
                       }
                     },
-                    "refId": "C",
+                    "refId": "D",
                     "hidden": false
                   }
                 }
@@ -5124,7 +5146,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -5172,8 +5194,8 @@
                     "barAlignment": 0,
                     "barWidthFactor": 0.6,
                     "drawStyle": "line",
-                    "fillOpacity": 50,
-                    "gradientMode": "opacity",
+                    "fillOpacity": 0,
+                    "gradientMode": "none",
                     "hideFrom": {
                       "legend": false,
                       "tooltip": false,
@@ -5181,6 +5203,9 @@
                     },
                     "insertNulls": false,
                     "lineInterpolation": "smooth",
+                    "lineStyle": {
+                      "fill": "solid"
+                    },
                     "lineWidth": 2,
                     "pointSize": 5,
                     "scaleDistribution": {
@@ -5216,14 +5241,76 @@
                         }
                       },
                       {
-                        "id": "custom.fillOpacity",
-                        "value": 0
-                      },
-                      {
                         "id": "color",
                         "value": {
                           "fixedColor": "orange",
                           "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "scope": "series",
+                      "options": "target"
+                    },
+                    "properties": [
+                      {
+                        "id": "custom.lineStyle",
+                        "value": {
+                          "dash": [
+                            10,
+                            10
+                          ],
+                          "fill": "dash"
+                        }
+                      },
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "yellow",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "matcher": {
+                      "id": "byName",
+                      "options": "[1h]"
+                    },
+                    "properties": [
+                      {
+                        "id": "color",
+                        "value": {
+                          "fixedColor": "blue",
+                          "mode": "fixed"
+                        }
+                      }
+                    ]
+                  },
+                  {
+                    "__systemRef": "hideSeriesFrom",
+                    "matcher": {
+                      "id": "byNames",
+                      "options": {
+                        "mode": "exclude",
+                        "names": [
+                          "[1h]",
+                          "target"
+                        ],
+                        "prefix": "All except:",
+                        "readOnly": true
+                      }
+                    },
+                    "properties": [
+                      {
+                        "id": "custom.hideFrom",
+                        "value": {
+                          "legend": false,
+                          "tooltip": true,
+                          "viz": true
                         }
                       }
                     ]
@@ -5252,7 +5339,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "text",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "code": {
@@ -5335,7 +5422,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -5452,7 +5539,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -5597,7 +5684,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -5698,7 +5785,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -5798,7 +5885,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -6046,7 +6133,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -6195,7 +6282,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -6366,7 +6453,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -6510,7 +6597,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -6629,7 +6716,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -6769,7 +6856,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -6927,7 +7014,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -7087,7 +7174,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -7231,7 +7318,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -7389,7 +7476,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -7509,7 +7596,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -7610,7 +7697,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -7732,7 +7819,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -7873,7 +7960,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -8038,7 +8125,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -8160,7 +8247,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -8301,7 +8388,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -8420,7 +8507,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -8542,7 +8629,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -8705,7 +8792,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -8897,7 +8984,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -9104,7 +9191,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -9223,7 +9310,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -9341,7 +9428,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -9452,7 +9539,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -9606,7 +9693,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -9891,7 +9978,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -10010,7 +10097,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.12",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -10176,7 +10263,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -10436,7 +10523,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -10577,7 +10664,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -10708,7 +10795,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -10826,7 +10913,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -10944,7 +11031,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -11062,7 +11149,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -11209,7 +11296,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -11350,7 +11437,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -11954,7 +12041,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -12130,7 +12217,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.11",
+            "version": "13.0.15",
             "spec": {
               "options": {
                 "annotations": {
@@ -12934,6 +13021,19 @@
                     {
                       "kind": "GridLayoutItem",
                       "spec": {
+                        "x": 0,
+                        "y": 24,
+                        "width": 12,
+                        "height": 8,
+                        "element": {
+                          "kind": "ElementReference",
+                          "name": "panel-55"
+                        }
+                      }
+                    },
+                    {
+                      "kind": "GridLayoutItem",
+                      "spec": {
                         "x": 12,
                         "y": 24,
                         "width": 12,
@@ -12953,7 +13053,7 @@
                         "height": 8,
                         "element": {
                           "kind": "ElementReference",
-                          "name": "panel-55"
+                          "name": "panel-48"
                         }
                       }
                     },
@@ -12979,20 +13079,20 @@
                         "height": 8,
                         "element": {
                           "kind": "ElementReference",
-                          "name": "panel-48"
+                          "name": "panel-45"
                         }
                       }
                     },
                     {
                       "kind": "GridLayoutItem",
                       "spec": {
-                        "x": 0,
-                        "y": 48,
+                        "x": 12,
+                        "y": 40,
                         "width": 12,
                         "height": 8,
                         "element": {
                           "kind": "ElementReference",
-                          "name": "panel-45"
+                          "name": "panel-49"
                         }
                       }
                     }
@@ -13019,19 +13119,6 @@
                         "element": {
                           "kind": "ElementReference",
                           "name": "panel-69"
-                        }
-                      }
-                    },
-                    {
-                      "kind": "GridLayoutItem",
-                      "spec": {
-                        "x": 12,
-                        "y": 0,
-                        "width": 12,
-                        "height": 8,
-                        "element": {
-                          "kind": "ElementReference",
-                          "name": "panel-49"
                         }
                       }
                     },
