@@ -122,7 +122,7 @@ services:
       - --trace-sample-fraction=1.0
       - --postpone-shutdown-for-proposals
       - --enable-state-diff=${ENABLE_STATE_DIFF:-false}
-      - --disable-partial-data-columns
+      - --enable-data-column-cache-snapshot
     environment:
       - BEACON_IMAGE=${BEACON_IMAGE}
       - NETWORK=${NETWORK}
