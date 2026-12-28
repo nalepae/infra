@@ -5,8 +5,8 @@
     "name": "adnmforf",
     "namespace": "default",
     "uid": "26031180-0c1d-41b6-aaf6-15166f98d552",
-    "resourceVersion": "1797409301625985",
-    "generation": 5,
+    "resourceVersion": "1798472378268009",
+    "generation": 6,
     "creationTimestamp": "2026-12-15T15:37:16Z",
     "labels": {
       "grafana.app/deprecatedInternalID": "2659938824941568"
@@ -17,12 +17,12 @@
       "grafana.app/managedBy": "classic-file-provisioning",
       "grafana.app/managerAllowsEdits": "true",
       "grafana.app/managerId": "dashboards",
-      "grafana.app/saved-from-ui": "Grafana v13.0.15 (6a3c6f6d97)",
-      "grafana.app/sourceChecksum": "80cafba50da53f9aeef24632df54d6e4",
+      "grafana.app/saved-from-ui": "Grafana v13.0.16 (ebdc448030)",
+      "grafana.app/sourceChecksum": "29dafada905abd0d70aefc472f77d1d9",
       "grafana.app/sourcePath": "/var/lib/grafana/dashboards/beacon-node.json",
-      "grafana.app/sourceTimestamp": "1793951519000",
+      "grafana.app/sourceTimestamp": "1797409403000",
       "grafana.app/updatedBy": "user:eg7d0o041yuiof",
-      "grafana.app/updatedTimestamp": "2026-12-16T08:21:41Z"
+      "grafana.app/updatedTimestamp": "2026-12-28T15:39:38Z"
     }
   },
   "spec": {
@@ -96,7 +96,7 @@
               "type": "dashboard"
             }
           },
-          "enable": true,
+          "enable": false,
           "hide": false,
           "iconColor": "red",
           "name": "Error",
@@ -124,7 +124,7 @@
               "refId": "Anno"
             }
           },
-          "enable": true,
+          "enable": false,
           "hide": false,
           "iconColor": "orange",
           "name": "Synced new block > 4s",
@@ -150,7 +150,7 @@
               "refId": "Anno"
             }
           },
-          "enable": true,
+          "enable": false,
           "hide": false,
           "iconColor": "green",
           "name": "Re-org",
@@ -1191,7 +1191,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -1286,7 +1286,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -1503,7 +1503,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -1592,7 +1592,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "gauge",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "barShape": "rounded",
@@ -2677,7 +2677,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -3121,7 +3121,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -3617,7 +3617,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -4216,7 +4216,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "gauge",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "barShape": "flat",
@@ -4319,7 +4319,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "gauge",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "barShape": "flat",
@@ -5339,7 +5339,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "text",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "code": {
@@ -5422,7 +5422,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -6386,6 +6386,388 @@
                     ]
                   }
                 ]
+              }
+            }
+          }
+        }
+      },
+      "panel-242": {
+        "kind": "Panel",
+        "spec": {
+          "id": 242,
+          "title": "Data column sidecars construction from execution layer success rate (getBlobsV2)",
+          "description": "",
+          "links": [],
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "query": {
+                      "kind": "DataQuery",
+                      "group": "prometheus",
+                      "version": "v0",
+                      "datasource": {
+                        "name": "prometheus"
+                      },
+                      "spec": {
+                        "editorMode": "code",
+                        "expr": "rate(data_columns_recovered_from_el_total[5m])/rate(data_columns_recovered_from_el_attempts[5m])",
+                        "legendFormat": "[5m]",
+                        "range": true
+                      }
+                    },
+                    "refId": "A",
+                    "hidden": false
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "query": {
+                      "kind": "DataQuery",
+                      "group": "prometheus",
+                      "version": "v0",
+                      "datasource": {
+                        "name": "prometheus"
+                      },
+                      "spec": {
+                        "editorMode": "code",
+                        "expr": "rate(data_columns_recovered_from_el_total[4h])/rate(data_columns_recovered_from_el_attempts[4h])",
+                        "instant": false,
+                        "legendFormat": "[4h]",
+                        "range": true
+                      }
+                    },
+                    "refId": "B",
+                    "hidden": false
+                  }
+                }
+              ],
+              "transformations": [],
+              "queryOptions": {}
+            }
+          },
+          "vizConfig": {
+            "kind": "VizConfig",
+            "group": "timeseries",
+            "version": "13.0.16",
+            "spec": {
+              "options": {
+                "annotations": {
+                  "clustering": -1,
+                  "multiLane": false
+                },
+                "legend": {
+                  "calcs": [],
+                  "displayMode": "list",
+                  "placement": "bottom",
+                  "showLegend": true
+                },
+                "tooltip": {
+                  "hideZeros": false,
+                  "mode": "single",
+                  "sort": "none"
+                }
+              },
+              "fieldConfig": {
+                "defaults": {
+                  "unit": "percentunit",
+                  "thresholds": {
+                    "mode": "absolute",
+                    "steps": [
+                      {
+                        "value": 0,
+                        "color": "green"
+                      },
+                      {
+                        "value": 80,
+                        "color": "red"
+                      }
+                    ]
+                  },
+                  "color": {
+                    "mode": "palette-classic"
+                  },
+                  "custom": {
+                    "axisBorderShow": false,
+                    "axisCenteredZero": false,
+                    "axisColorMode": "text",
+                    "axisLabel": "",
+                    "axisPlacement": "auto",
+                    "barAlignment": 0,
+                    "barWidthFactor": 0.6,
+                    "drawStyle": "line",
+                    "fillOpacity": 50,
+                    "gradientMode": "opacity",
+                    "hideFrom": {
+                      "legend": false,
+                      "tooltip": false,
+                      "viz": false
+                    },
+                    "insertNulls": false,
+                    "lineInterpolation": "smooth",
+                    "lineWidth": 2,
+                    "pointSize": 5,
+                    "scaleDistribution": {
+                      "type": "linear"
+                    },
+                    "showPoints": "auto",
+                    "showValues": false,
+                    "spanNulls": false,
+                    "stacking": {
+                      "group": "A",
+                      "mode": "none"
+                    },
+                    "thresholdsStyle": {
+                      "mode": "off"
+                    }
+                  }
+                },
+                "overrides": []
+              }
+            }
+          }
+        }
+      },
+      "panel-243": {
+        "kind": "Panel",
+        "spec": {
+          "id": 243,
+          "title": "Data column sidecars reconstruction",
+          "description": "",
+          "links": [],
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "query": {
+                      "kind": "DataQuery",
+                      "group": "prometheus",
+                      "version": "v0",
+                      "datasource": {
+                        "name": "prometheus"
+                      },
+                      "spec": {
+                        "editorMode": "code",
+                        "expr": "sum(rate(beacon_data_availability_reconstruction_time_milliseconds_bucket[$__rate_interval])) by (le)",
+                        "format": "heatmap",
+                        "legendFormat": "__auto",
+                        "range": true
+                      }
+                    },
+                    "refId": "A",
+                    "hidden": false
+                  }
+                }
+              ],
+              "transformations": [],
+              "queryOptions": {}
+            }
+          },
+          "vizConfig": {
+            "kind": "VizConfig",
+            "group": "heatmap",
+            "version": "13.0.16",
+            "spec": {
+              "options": {
+                "annotations": {
+                  "clustering": -1,
+                  "multiLane": false
+                },
+                "calculate": false,
+                "cellGap": 1,
+                "color": {
+                  "exponent": 0.5,
+                  "fill": "dark-orange",
+                  "mode": "scheme",
+                  "reverse": false,
+                  "scale": "exponential",
+                  "scheme": "RdYlBu",
+                  "steps": 64
+                },
+                "exemplars": {
+                  "color": "rgba(255,0,255,0.7)"
+                },
+                "filterValues": {
+                  "le": 1e-9
+                },
+                "legend": {
+                  "show": false
+                },
+                "rowsFrame": {
+                  "layout": "auto"
+                },
+                "tooltip": {
+                  "mode": "single",
+                  "showColorScale": false,
+                  "yHistogram": false
+                },
+                "yAxis": {
+                  "axisPlacement": "left",
+                  "reverse": false,
+                  "unit": "ms"
+                }
+              },
+              "fieldConfig": {
+                "defaults": {
+                  "custom": {
+                    "hideFrom": {
+                      "legend": false,
+                      "tooltip": false,
+                      "viz": false
+                    },
+                    "scaleDistribution": {
+                      "type": "linear"
+                    }
+                  }
+                },
+                "overrides": []
+              }
+            }
+          }
+        }
+      },
+      "panel-244": {
+        "kind": "Panel",
+        "spec": {
+          "id": 244,
+          "title": "Data column sidecars reconstruction count",
+          "description": "",
+          "links": [],
+          "data": {
+            "kind": "QueryGroup",
+            "spec": {
+              "queries": [
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "query": {
+                      "kind": "DataQuery",
+                      "group": "prometheus",
+                      "version": "v0",
+                      "datasource": {
+                        "name": "prometheus"
+                      },
+                      "spec": {
+                        "editorMode": "code",
+                        "expr": "increase(beacon_data_availability_reconstruction_time_milliseconds_count[5m])",
+                        "legendFormat": "[5m]",
+                        "range": true
+                      }
+                    },
+                    "refId": "A",
+                    "hidden": false
+                  }
+                },
+                {
+                  "kind": "PanelQuery",
+                  "spec": {
+                    "query": {
+                      "kind": "DataQuery",
+                      "group": "prometheus",
+                      "version": "v0",
+                      "datasource": {
+                        "name": "prometheus"
+                      },
+                      "spec": {
+                        "editorMode": "code",
+                        "expr": "increase(beacon_data_availability_reconstruction_time_milliseconds_count[4h])",
+                        "instant": false,
+                        "legendFormat": "[4h]",
+                        "range": true
+                      }
+                    },
+                    "refId": "B",
+                    "hidden": false
+                  }
+                }
+              ],
+              "transformations": [],
+              "queryOptions": {}
+            }
+          },
+          "vizConfig": {
+            "kind": "VizConfig",
+            "group": "timeseries",
+            "version": "13.0.16",
+            "spec": {
+              "options": {
+                "annotations": {
+                  "clustering": -1,
+                  "multiLane": false
+                },
+                "legend": {
+                  "calcs": [],
+                  "displayMode": "list",
+                  "placement": "bottom",
+                  "showLegend": true
+                },
+                "tooltip": {
+                  "hideZeros": false,
+                  "mode": "single",
+                  "sort": "none"
+                }
+              },
+              "fieldConfig": {
+                "defaults": {
+                  "thresholds": {
+                    "mode": "absolute",
+                    "steps": [
+                      {
+                        "value": 0,
+                        "color": "green"
+                      },
+                      {
+                        "value": 80,
+                        "color": "red"
+                      }
+                    ]
+                  },
+                  "color": {
+                    "mode": "palette-classic"
+                  },
+                  "custom": {
+                    "axisBorderShow": false,
+                    "axisCenteredZero": false,
+                    "axisColorMode": "text",
+                    "axisLabel": "",
+                    "axisPlacement": "auto",
+                    "barAlignment": 0,
+                    "barWidthFactor": 0.6,
+                    "drawStyle": "line",
+                    "fillOpacity": 50,
+                    "gradientMode": "opacity",
+                    "hideFrom": {
+                      "legend": false,
+                      "tooltip": false,
+                      "viz": false
+                    },
+                    "insertNulls": false,
+                    "lineInterpolation": "smooth",
+                    "lineWidth": 2,
+                    "pointSize": 5,
+                    "scaleDistribution": {
+                      "type": "linear"
+                    },
+                    "showPoints": "auto",
+                    "showValues": false,
+                    "spanNulls": false,
+                    "stacking": {
+                      "group": "A",
+                      "mode": "none"
+                    },
+                    "thresholdsStyle": {
+                      "mode": "off"
+                    }
+                  }
+                },
+                "overrides": []
               }
             }
           }
@@ -7476,7 +7858,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -7596,7 +7978,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -7697,7 +8079,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -7819,7 +8201,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -8125,7 +8507,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -8247,7 +8629,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -8388,7 +8770,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -8507,7 +8889,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "heatmap",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -8629,7 +9011,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -8792,7 +9174,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -9191,7 +9573,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "timeseries",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "annotations": {
@@ -9428,7 +9810,7 @@
           "vizConfig": {
             "kind": "VizConfig",
             "group": "stat",
-            "version": "13.0.15",
+            "version": "13.0.16",
             "spec": {
               "options": {
                 "colorMode": "value",
@@ -13093,6 +13475,45 @@
                         "element": {
                           "kind": "ElementReference",
                           "name": "panel-49"
+                        }
+                      }
+                    },
+                    {
+                      "kind": "GridLayoutItem",
+                      "spec": {
+                        "x": 0,
+                        "y": 48,
+                        "width": 12,
+                        "height": 8,
+                        "element": {
+                          "kind": "ElementReference",
+                          "name": "panel-243"
+                        }
+                      }
+                    },
+                    {
+                      "kind": "GridLayoutItem",
+                      "spec": {
+                        "x": 12,
+                        "y": 48,
+                        "width": 12,
+                        "height": 8,
+                        "element": {
+                          "kind": "ElementReference",
+                          "name": "panel-244"
+                        }
+                      }
+                    },
+                    {
+                      "kind": "GridLayoutItem",
+                      "spec": {
+                        "x": 12,
+                        "y": 56,
+                        "width": 12,
+                        "height": 8,
+                        "element": {
+                          "kind": "ElementReference",
+                          "name": "panel-242"
                         }
                       }
                     }
